@@ -28,7 +28,7 @@ This page outlines your rights as a consumer and provides links to key resources
   - Visit [this guide](https://www.consumer.ftc.gov) for detailed information about consumer protection laws.
 
 - **Seek Legal Assistance**:
-  - If your rights have been violated, consult with a legal aid organization. See the [Legal Assistance](Legal_Assistance.md) page for more details.
+  - If your rights have been violated, consult with a legal aid organization. See the [Legal Assistance](Legal-Assistance.md) page for more details.
 
 ---
 
